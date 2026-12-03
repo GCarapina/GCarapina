@@ -1,6 +1,6 @@
 Olá! Eu sou Gustavo Carapina 👋
 
-Sou Técnico em Informática, formado pela FIEB – ITB Antônio Arantes Filho, com experiência em suporte técnico, atendimento a clientes, diagnóstico e resolução de problemas de TI.
+Sou Progrmador em Java, formado pela FIEB – ITB Antônio Arantes Filho, com experiência em suporte técnico, atendimento a clientes, diagnóstico e resolução de problemas de TI.
 
 Minha trajetória profissional começou na área de suporte, atuando no atendimento telefônico, abertura e direcionamento de chamados. Posteriormente, passei a trabalhar diretamente na resolução de ocorrências técnicas por meio de acesso remoto aos servidores locais dos clientes.
 
